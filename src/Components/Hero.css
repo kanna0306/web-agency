@@ -1,0 +1,98 @@
+ .hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+
+
+
+
+
+background: linear-gradient(
+180deg,
+#c7c5c5 0%,
+#f5f5f5 40%,
+#bdbbbb 70%,
+#c0bfbf 100%
+);
+
+font-family: "Poppins", sans-serif;
+}
+
+.hero-container{
+max-width:800px;
+padding:20px;
+}
+
+.agency-name{
+letter-spacing:4px;
+font-size:14px;
+color:#666;
+margin-bottom:20px;
+text-transform:uppercase;
+}
+
+.hero-title{
+font-size:64px;
+font-weight:800;
+line-height:1.2;
+color:#111;
+}
+
+.hero-title span{
+background: linear-gradient(90deg,#000,#555);
+-webkit-background-clip:text;
+color:transparent;
+font-style:italic;
+}
+
+.hero-tagline{
+margin-top:20px;
+font-size:18px;
+color:#555;
+line-height:1.6;
+}
+
+
+
+.hero-btn{
+margin-top:40px;
+padding:16px 42px;
+border:none;
+border-radius:40px;
+font-weight:600;
+font-size:16px;
+cursor:pointer;
+color:white;
+
+background: linear-gradient(135deg,#000000,#3a3a3a);
+
+box-shadow:0 10px 25px rgba(0,0,0,0.25);
+
+transition:all 0.3s ease;
+}
+
+.hero-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 15px 35px rgba(0,0,0,0.35);
+}
+
+
+
+@media (max-width:768px){
+
+.hero-title{
+font-size:42px;
+}
+
+.hero-tagline{
+font-size:16px;
+}
+
+.hero-btn{
+padding:14px 32px;
+}
+
+}
